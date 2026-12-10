@@ -119,18 +119,18 @@ MD5sum: 40488b2d47f5d854734fcf5a1e16b0a6
 Description: Command-line interface for Jira Cloud
 
 Package: nrq
-Version: 1.1.62
+Version: 1.1.66
 Architecture: arm64
 Maintainer: Open CLI Collective <https://github.com/open-cli-collective>
-Installed-Size: 9345
+Installed-Size: 9409
 Homepage: https://github.com/open-cli-collective/newrelic-cli
 Priority: optional
 Section: 
-Filename: pool/main/n/nrq/nrq_1.1.62_arm64.deb
-Size: 3780118
-SHA256: db380f0dcf5236f2085d0c3f531d4eee93ea0600d2de031a2b3134142650d026
-SHA1: aaf8f752db3ac1e1847088fb721d23c2639a63bf
-MD5sum: 14962f9504ed0d7ac32168454f955117
+Filename: pool/main/n/nrq/nrq_1.1.66_arm64.deb
+Size: 3800568
+SHA256: fd222838cafbb7440edeb9e47d7234d3f75107d2e0363bfe015edc8b7ed665b3
+SHA1: 6d583bb8619c71a8ecdf3bf63da14b64f5fc23bf
+MD5sum: 09341fa89013d438a39b5b049f422d89
 Description: Command-line interface for New Relic
 
 Package: retune
