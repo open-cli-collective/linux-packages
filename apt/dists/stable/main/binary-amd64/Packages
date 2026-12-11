@@ -180,18 +180,18 @@ MD5sum: e522770edc7f32eae3a51fd79dc1bc71
 Description: Slack app steps that have no API, done in a headless browser
 
 Package: slck
-Version: 3.2.94
+Version: 3.2.95
 Architecture: amd64
 Maintainer: Open CLI Collective <https://github.com/open-cli-collective>
-Installed-Size: 10449
+Installed-Size: 10457
 Homepage: https://github.com/open-cli-collective/slack-chat-api
 Priority: optional
 Section: 
-Filename: pool/main/s/slck/slck_3.2.94_amd64.deb
-Size: 4330584
-SHA256: 732762793a0969755cb6078212433e0a4975fd3038a26df0cbcb14a86512eacd
-SHA1: 13ae6c78d95cdfd14a9864937f30e315b9c7c396
-MD5sum: 60ed13de636734fe0ee480c4b7886de6
+Filename: pool/main/s/slck/slck_3.2.95_amd64.deb
+Size: 4333044
+SHA256: f85a455dab98b12d84b98ef85a26a8afdbe3c2502cedbf602aa53b484aae0edf
+SHA1: 120227a29b1dcd5e0d213ea88e274af6a552b4a8
+MD5sum: a138f99c83e87a8bfbfb04873ba41a39
 Description: Command-line interface for Slack
 
 Package: spotify-cli
