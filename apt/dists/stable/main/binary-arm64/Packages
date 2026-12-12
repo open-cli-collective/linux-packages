@@ -59,18 +59,18 @@ MD5sum: 9adb23158b33c1d05687dfb4c1dac0d0
 Description: Read-only command-line interface for Google services
 
 Package: google-readwrite
-Version: 2.0.20
+Version: 3.0.22
 Architecture: arm64
 Maintainer: Open CLI Collective <https://github.com/open-cli-collective>
-Installed-Size: 21057
+Installed-Size: 21121
 Homepage: https://github.com/open-cli-collective/google-cli
 Priority: optional
 Section: 
-Filename: pool/main/g/google-readwrite/google-readwrite_2.0.20_arm64.deb
-Size: 7551308
-SHA256: 6c463e61e4fa08b0cb5b743f522a828146a0fa76145b2d2f691bf0188ded7df8
-SHA1: ecec4fc43323bbeb53d0e782563b0d9731ecb100
-MD5sum: a7a1a04bcbc13c1913528c294c7e6cb2
+Filename: pool/main/g/google-readwrite/google-readwrite_3.0.22_arm64.deb
+Size: 7566074
+SHA256: a63c4dd30985e8a450d23cd32ca2a4a01ce9db6327d1e5a68d85bb57e0dcb1d3
+SHA1: c8843a886b2ffca92fcfa05978c00793e6164ab2
+MD5sum: d6f7e6280e7eecafab72be9d8f3f0e51
 Description: Read-write command-line interface for Google services
 
 Package: granola
