@@ -1,16 +1,16 @@
 Package: cfl
-Version: 1.3.118
+Version: 1.3.119
 Architecture: arm64
 Maintainer: Open CLI Collective <https://github.com/open-cli-collective>
 Installed-Size: 12673
 Homepage: https://github.com/open-cli-collective/atlassian-cli
 Priority: optional
 Section: 
-Filename: pool/main/c/cfl/cfl_1.3.118_arm64.deb
-Size: 4872914
-SHA256: 995bef5bd69025a67373baa6dbd0b685b2b64df679bfcae92a7e5173dfe9abd6
-SHA1: fa826adf28d23fbf885bddc3530c3b5e199687ad
-MD5sum: 876647277620c328f09fa6da2739eef3
+Filename: pool/main/c/cfl/cfl_1.3.119_arm64.deb
+Size: 4872494
+SHA256: 6d23cd205b2e3e0b2829b201cc306b10d9374ffdade62cd610d033251b1af8de
+SHA1: 7ee3f630022190f1074150ec959ab200fee06173
+MD5sum: 9fd6eda88d174bcb20c4ceedd97bdb10
 Description: Command-line interface for Atlassian Confluence Cloud
 
 Package: cpm
