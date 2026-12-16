@@ -89,18 +89,18 @@ MD5sum: fb03813a6694d69da291f555508c1181
 Description: Read-only command-line interface for Granola meeting notes
 
 Package: hspt
-Version: 0.1.31
+Version: 0.1.32
 Architecture: amd64
 Maintainer: Open CLI Collective <https://github.com/open-cli-collective>
 Installed-Size: 8937
 Homepage: https://github.com/open-cli-collective/hubspot-cli
 Priority: optional
 Section: 
-Filename: pool/main/h/hspt/hspt_0.1.31_amd64.deb
-Size: 3598870
-SHA256: 5e0a7e6ff79043cdf17a6822f9fbf912932c97e6907836ee2e406615c7d09e0b
-SHA1: 9cd3958e3b8faabe1966bd4790fb7302478078ba
-MD5sum: c3bc7002a1fa8dbacf129762d5551ff1
+Filename: pool/main/h/hspt/hspt_0.1.32_amd64.deb
+Size: 3598866
+SHA256: e93c982ac5d67f4ae1e8ff0acf9bfeffad0f0dfdadc4451a16796bad962a5362
+SHA1: a5e8b1412975347903538b10444c6aade78fa75b
+MD5sum: 165c99fd75a2a839bb67a4368890f334
 Description: Command-line interface for HubSpot
 
 Package: jtk
