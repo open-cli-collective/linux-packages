@@ -44,18 +44,18 @@ MD5sum: 1a65099594c1a81cdf400d113726e0bc
 Description: Automated pull-request review CLI
 
 Package: google-readonly
-Version: 3.0.22
+Version: 3.0.25
 Architecture: arm64
 Maintainer: Open CLI Collective <https://github.com/open-cli-collective>
-Installed-Size: 20929
+Installed-Size: 21057
 Homepage: https://github.com/open-cli-collective/google-cli
 Priority: optional
 Section: 
-Filename: pool/main/g/google-readonly/google-readonly_3.0.22_arm64.deb
-Size: 7493998
-SHA256: 51fad677976513ff18e5857ab41b611be562bd07dbdbf2398f0c2ca02f28a15d
-SHA1: ae303c2eaaad55a0fc12ba4ed3e9ad0a3b74af20
-MD5sum: 3a063be279ac0331e22ddf922e301a49
+Filename: pool/main/g/google-readonly/google-readonly_3.0.25_arm64.deb
+Size: 7603682
+SHA256: 75b9bf557674d52098c34f45a864743287c50c4bd9502e66a0bb7caa95b73330
+SHA1: 415d9519dd285937bea47b9e1ac3d32601536767
+MD5sum: 0b4746339a0d5b9ed8917720a2222f34
 Description: Read-only command-line interface for Google services
 
 Package: google-readwrite
