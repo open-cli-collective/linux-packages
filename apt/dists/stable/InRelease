@@ -4,44 +4,44 @@ Hash: SHA512
 Origin: Open CLI Collective
 Label: Open CLI Collective
 Codename: stable
-Date: Thu, 17 Dec 2026 15:51:52 UTC
+Date: Thu, 17 Dec 2026 16:24:53 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Open CLI Collective APT Repository
 MD5Sum:
- 914e5060a5411b83dffacdd6799d0732 7317 main/binary-amd64/Packages
- 1117e4dae5a8351326673d63380c21e8 2402 main/binary-amd64/Packages.gz
+ 33f0653c74364760eecdb34229b041eb 7317 main/binary-amd64/Packages
+ af7f93be8c53657f30cdc4c66ec4bf3a 2405 main/binary-amd64/Packages.gz
  f93fc557e532ce960a4e462f74d1fdce 139 main/binary-amd64/Release
- c561110d1ec9c6341f7638b4f7b74ffa 7315 main/binary-arm64/Packages
- e348718306ef30894f55c8dbb0d01ae8 2410 main/binary-arm64/Packages.gz
+ 8afef7617396a0f33a20ef8770546173 7315 main/binary-arm64/Packages
+ ab411d5b6f98af9c6716044daae5cee5 2410 main/binary-arm64/Packages.gz
  48140e14670c374fa4a47df7700581f1 139 main/binary-arm64/Release
 SHA1:
- 3e0ae8bbd9a3e144423b90da4b4971f532105abd 7317 main/binary-amd64/Packages
- fd954bd34ca017ee1e174237c77e799005ccfdc6 2402 main/binary-amd64/Packages.gz
+ 4e7158a3c566abd31823019dc1260531614224a0 7317 main/binary-amd64/Packages
+ 7626dfd6356cf8db8944cb7b508d50eab34dcc68 2405 main/binary-amd64/Packages.gz
  e7a9bf215088d768f3d5a2b8838129502bb8ba6a 139 main/binary-amd64/Release
- 85acbe053d01f275dd4699f0e2576a8dacf6ee14 7315 main/binary-arm64/Packages
- 49796ae86605e8747ae2bde2ebe89ce342321825 2410 main/binary-arm64/Packages.gz
+ 17e058421ae58d8be625e3bcb0304b427f01aa0f 7315 main/binary-arm64/Packages
+ ed6c1a7a708a6579a46737c0c6d35f3f2dc395ec 2410 main/binary-arm64/Packages.gz
  c96393e95b0ad91aabebc328051f962459f55d67 139 main/binary-arm64/Release
 SHA256:
- 84d4c07b850c77ad6f48820ede1edaf90413faf93b1e543d2469a8e312174356 7317 main/binary-amd64/Packages
- cbb1a4acaed5e52b10bed74be2981be25862956a273abef009d74e429dad15ad 2402 main/binary-amd64/Packages.gz
+ 7378b657f1465bdb9ec17a4b711823fdef04f45b1898962e8ad741627f341789 7317 main/binary-amd64/Packages
+ 0cd413bc9e646a2ab3e1ab294521e98973b5eb21adfa0d01a4e4e881483e5b41 2405 main/binary-amd64/Packages.gz
  2922b55811da9036f595a9a71e94080ad262af6201eb2b5080b18f2fa0925425 139 main/binary-amd64/Release
- 3aa95dc0ebad8629e6a133123c0527e0b59058d5d692237f7de861d55871b8e7 7315 main/binary-arm64/Packages
- 872ab93a685bbea03bb02a3d5f410d758c33139d8c9be007ec0d1076705d957d 2410 main/binary-arm64/Packages.gz
+ ed2fdfaef18c6e13f295c43ce598667da43eef06e67ce5f6ed36b28e981c31ac 7315 main/binary-arm64/Packages
+ 6e1fa866a71b831d627a553201e2b6ecd1fb47441909287063b066e164f01e7d 2410 main/binary-arm64/Packages.gz
  0924bf407e9490983bd82d685285268233aed8e8cafbcbdd4cfa10e9ffe72af8 139 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEHLXamqD8BJ59dZZrYx7wF6zGx3YFAmskBRkACgkQYx7wF6zG
-x3Z0Bg/+MNnaOl6hupaHJJUXENTN3MKG3+3pRzkpVDgKe565FSgRkq1a03cwTCF6
-JZMmFYtH2yJuJXp9+4R0bieNhQ7VkL2Q7w3dq/wkooDT3R5s6VohY6ZER692Pd8f
-3eE/RhUToQQHGZ3cA01NR/IgWMhXjCkuOEDFmzuCKEpX0ymluQkDXqe/C/EQSTDF
-LgV5zff0nQyKJvzDEYQsQU0tRZWNAfYvHHU3yv+8t6iT/sl2Wwv10ahhbvK/HvvF
-0m0azNRT0eV3hqthDOBQWd0BukcO0Z4uObl8Zt3b5z7AQbBbMB60G9tuCNzc8o1v
-VzLBz8XvXZuHkiy0gcbhLp/Cl65nIADnfp4tJbhFJ0fyJzS724yjvReP1um1XdI4
-87NzrUaRd8tID2Kfjshw8K7fYbTeLILdoi26RIA1KAxrY4iMCCFk9H91lyqJoCub
-dPvRc/Le/8KaHv4qA0lFVH/E6MBJGWZ+k0+X2rC4kEp+tUHriIIUA+p8gbjpJEko
-i6Vvp2+/jdiBaugqgFxZihNGf8OlBFCCH+ajIDyXXJOUx/KjimGvbXHuvJcZP/NS
-frgAvYgKza48w2NEjSiYhDv3zE3LFABO0iqKp785BN1JLrvrRQFRpwxwiqGgs6fK
-PHaQ71lW1Uet2fAQesEqGtMy7+G5KEa567EL5HDeCg0bZsCRNfw=
-=hn7q
+iQIzBAEBCgAdFiEEHLXamqD8BJ59dZZrYx7wF6zGx3YFAmskDNUACgkQYx7wF6zG
+x3ZzEhAAhVEfOlY+mYcIbALHyLzxxdyXPbRtlGh0KRveGTCdkKJraiE5j85Frmwv
+zsoGBNSOx6Hr1whiLJfA2AYdvc6DjXzKwA7SgtdFz81DZ26xYJ6iGA7vF8HA4K8W
+i2al7k1juJQe80s9BlynO9Pz/zJPnqrKmt6SAh2g0Ux//lDmT4FvBzWoLvSq+pH1
+btoiZOcOVhdIooQ3qDx/buwP1WaKfrnzhSpwp+Q1+t1wax+gH3dV2nlKz96peNIK
+i37MXoXh4k+3fhfuG09NVs+Hc5aHfTRvTvwmgh0G8+K8ZPMwy4L/1zja3e96URGc
+FPRliiClomfJ1Ay7c39cfvcR16gx7ooDHPhTkTrqYeG5wBE3P6ru3azOnzOqAIWK
+U66kP4B2C6MA9XWJcn0HM8rx3kJ01rgPXVcVzwprsOr8oO48v5JjjH+txfMS3OhC
+S5UHtODTB3O7svS25OD5O6AbIZ0SEWbsbCxuKx3Ael4EzDjj2ZqP3Odc5JWcL5d3
+6VCvUFmg0C66PYXKXl3ZeCcOD74+pA0AOwnvjt/AEOYYIy4rbAEpPzYV8vfOjSkK
+hFHCRiRYznDzNxyFdkZ3ZnmH8mlUDhpLUCUOUZ7QFjol+aVtrTKMDJrtj7F5Odmd
+5/7lrEOxUN+/hmkXdEPTnlZkqQyaDLiNuRs9QEKGeLphGKQ2jsY=
+=Nwmf
 -----END PGP SIGNATURE-----
