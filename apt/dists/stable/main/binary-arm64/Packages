@@ -29,18 +29,18 @@ MD5sum: f4d3b0fb3f7c58c443a7974d5cbe0227
 Description: TUI for managing Claude Code plugins
 
 Package: cr
-Version: 0.11.389
+Version: 0.11.390
 Architecture: arm64
 Maintainer: Open CLI Collective <open-cli-collective@users.noreply.github.com>
 Installed-Size: 19713
 Homepage: https://github.com/open-cli-collective/codereview-cli
 Priority: optional
 Section: 
-Filename: pool/main/c/cr/cr_0.11.389_arm64.deb
-Size: 7877106
-SHA256: 80bfc419dd8e1ae592c11a970efaee99655aefc5881f2c98b7efca149f184ab0
-SHA1: 991f56446c420a0ea8fe30e324baa63f4746fe61
-MD5sum: 098994d468b93dc1ef0c4e0ff2945a80
+Filename: pool/main/c/cr/cr_0.11.390_arm64.deb
+Size: 7876944
+SHA256: 9b75a7f3222bc6cce2bd0bd3f0f55ed18531a196b5bb3f525c1acb97f95b9780
+SHA1: 1d0f0aa13a62fd002a09c6055427e4cb53e02039
+MD5sum: c38a214cd7728edb32da6f7df450c438
 Description: Automated pull-request review CLI
 
 Package: google-readonly
