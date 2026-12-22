@@ -195,17 +195,17 @@ MD5sum: 9bca89611a6003481f9ae02a6510dbe4
 Description: Command-line interface for Slack
 
 Package: spotify-cli
-Version: 0.1.24
+Version: 0.1.30
 Architecture: arm64
 Maintainer: Open CLI Collective <open-cli-collective@users.noreply.github.com>
 Installed-Size: 11777
 Homepage: https://github.com/open-cli-collective/spotify-cli
 Priority: optional
 Section: 
-Filename: pool/main/s/spotify-cli/spotify-cli_0.1.24_arm64.deb
-Size: 4573846
-SHA256: ce4422a9a4e9e7c337ddf75536d499082f1f079af44cf1df90c38dccabf8c453
-SHA1: 36e180a02354d7ad330fcc39db76dbb935fd7b49
-MD5sum: b8e7c60d97884af2468a8d59643f5efe
+Filename: pool/main/s/spotify-cli/spotify-cli_0.1.30_arm64.deb
+Size: 4574610
+SHA256: e4154dec04976f3fe78b96b03e2277cc42e7c7db9893915ec4bb717618af4661
+SHA1: 82d2d389d6689aeabd3762b64babac6d05e47a28
+MD5sum: a1146ed7b32acf2a3e54e6a24334aa55
 Description: Spotify from the command line
 
