@@ -134,18 +134,18 @@ MD5sum: 9dec1a967fb40f27cdeca4ad52bdf9eb
 Description: Command-line interface for New Relic
 
 Package: retune
-Version: 0.5.179
+Version: 0.5.180
 Architecture: amd64
-Installed-Size: 72899
+Installed-Size: 73525
 Maintainer: rianjs
 Depends: libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: sound
-Filename: pool/main/r/retune/retune_0.5.179_amd64.deb
-Size: 22502324
-SHA256: 47c5e0e78b6a149eca28f4f91b55f446189ba402636679f4846b9ad9d6820239
-SHA1: 4748b3f669d37014cde99a43daa0a40c99d55ed1
-MD5sum: 64def2a2f3c06b6ff3b6088885570296
+Filename: pool/main/r/retune/retune_0.5.180_amd64.deb
+Size: 22700776
+SHA256: b4144a8952c2cafc2d7f3f26d0feec30de37814936b8956efb5154e43cc7491e
+SHA1: bdae673365d4e7f34c8a03fe2a90148d4a091682
+MD5sum: 3f65f769685b89699e5db9533c03dc8d
 Description: Retune desktop shell — iTunes-style Spotify wrapper with local metadata overlay
  (none)
 
